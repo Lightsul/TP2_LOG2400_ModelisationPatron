@@ -14,3 +14,29 @@ Reserve::Reserve(std::string identifiant, std::string nom, std::string complemen
     , seuil_(seuil)
 {
 }
+
+bool Reserve::estFaible() const 
+{
+    return quantite_ < seuil_;
+}
+
+void Reserve::changerQuantite(double nouvelleQuantite)
+{
+    bool etaitFaible = estFaible();
+    quantite_ = util::arrondir(nouvelleQuantite);
+    if (etaitFaible != estFaible()) 
+    {
+        avertir();
+    }
+}
+
+void Reserve::ajouter(double quantite) { changerQuantite(quantite_ + quantite);}
+void Reserve::retirer(double quantite) { changerQuantite(quantite_ - quantite);}
+
+void Reserve::avertir()
+{
+    for (ObservateurReserve* o : observateurs_)
+        o-> mettreAJour(*this);
+}
+
+    

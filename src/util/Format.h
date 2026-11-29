@@ -4,4 +4,6 @@
 
 namespace util {
 
+double arrondir(double valeur);
+
 } // namespace util

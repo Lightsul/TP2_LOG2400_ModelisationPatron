@@ -5,4 +5,14 @@
 #include <vector>
 
 class Sujet {
+    public:
+    virtual ~Sujet() = default;
+
+    void attacher(ObservateurReserve& observateur);
+    void detacher(ObservateurReserve& observateur);
+
+    protected:
+    virtual void avertir() = 0;
+
+    std::vector<ObservateurReserve*> observateurs_;
 };

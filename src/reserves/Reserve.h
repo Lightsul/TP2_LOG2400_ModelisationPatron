@@ -10,7 +10,16 @@ public:
     Reserve(std::string identifiant, std::string nom, std::string complement,
             std::string unite, double quantite, double seuil);
 
+    bool estFaible() const;
+    void ajouter(double quantite);
+    void retirer(double quantite);   
+    
+protected:
+        void avertir() override;
+
 private:
+
+    void changerQuantite(double nouvelleQuantite);
     std::string identifiant_;
     std::string nom_;
     std::string complement_;
