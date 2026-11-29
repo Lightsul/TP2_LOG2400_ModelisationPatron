@@ -9,4 +9,6 @@
 #include <string>
 
 class FabriqueComposants {
+public:
+    virtual ~FabriqueComposants() = default;
 };

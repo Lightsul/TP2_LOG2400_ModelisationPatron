@@ -39,4 +39,16 @@ void Reserve::avertir()
         o-> mettreAJour(*this);
 }
 
+std::string Reserve::decrireEtat() const
+{
+    std::string etat = estFaible() ? "faible" : "de nouveau suffisante";
+    return "Réserve " + complement_ + " " + etat + " : "
+         + util::formater(quantite_) + " " + unite_ + ".";
+} 
+
+const std::string& Reserve::identifiant() const { return identifiant_; }
+const std::string& Reserve::nom() const         { return nom_; }
+const std::string& Reserve::complement() const  { return complement_; }
+const std::string& Reserve::unite() const       { return unite_; }
+double Reserve::quantite() const                { return quantite_; }
     

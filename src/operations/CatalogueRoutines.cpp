@@ -5,5 +5,4 @@
 
 CatalogueRoutines::CatalogueRoutines(Reglages& reglages)
 {
-    // TODO
 }

@@ -6,4 +6,6 @@ namespace util {
 
 double arrondir(double valeur);
 
-} // namespace util
+std::string formater(double valeur);
+
+}

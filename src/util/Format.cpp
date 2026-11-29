@@ -13,4 +13,15 @@ double arrondir(double valeur)
     return std::round(valeur * precision) / precision;
 }
 
-} // namespace util
+std::string formater(double valeur)
+{
+    std::ostringstream flux;
+    flux << std::setprecision(10) << arrondir(valeur);
+
+    std::string texte = flux.str();
+    for (char& c : texte)
+        if (c == '.') c = ',';                           
+    return texte;
+}
+
+}

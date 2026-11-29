@@ -1,6 +1,10 @@
+#include "composants/FabriqueCompacte.h"
+#include "composants/FabriquePro.h"
 #include "console/Console.h"
+#include "machine/MachinePolyInfusion.h"
 
 #include <iostream>
+#include <memory>
 #include <string>
 
 #ifdef _WIN32
@@ -22,8 +26,14 @@ int main(int argc, char* argv[])
     }
     const std::string modele = argv[1];
 
-    // TODO : créer et initialiser les objets de votre conception pour le modèle choisi.
-    // Ce gabarit ne fournit aucune logique métier ni implémentation de patron.
+    std::unique_ptr<FabriqueComposants> fabrique;
+    if (modele == "compact") {
+        fabrique = std::make_unique<FabriqueCompacte>();
+    } else {
+        fabrique = std::make_unique<FabriquePro>();
+    }
+    MachinePolyInfusion machine(*fabrique);
+
     std::cout << "Machine PolyInfusion démarrée : modèle "
               << (modele == "compact" ? "Compact" : "Pro") << ".\n";
 
@@ -42,28 +52,22 @@ int main(int argc, char* argv[])
             std::cout << "Erreur : " << instruction.erreur << '\n';
             break;
         case console::TypeInstruction::Selection:
-            // TODO : déléguer la sélection à votre application (instruction.the).
             std::cout << "À implémenter : sélection du thé.\n";
             break;
         case console::TypeInstruction::Infuser:
-            // TODO : déléguer la préparation d’une portion à votre application.
             std::cout << "À implémenter : préparation du thé.\n";
             break;
         case console::TypeInstruction::Reserves:
-            // TODO : déléguer l’affichage des réserves à votre application.
-            std::cout << "À implémenter : affichage des réserves.\n";
+            machine.afficherReserves();
             break;
         case console::TypeInstruction::RemplirEau:
-            // TODO : déléguer le remplissage (instruction.quantite, en mL).
-            std::cout << "À implémenter : remplissage d’eau.\n";
+            machine.remplirEau(instruction.quantite);
             break;
         case console::TypeInstruction::RemplirThe:
-            // TODO : déléguer le remplissage (instruction.the, instruction.quantite en g).
-            std::cout << "À implémenter : remplissage de thé.\n";
+            machine.remplirThe(instruction.the, instruction.quantite);
             break;
         case console::TypeInstruction::Notifications:
-            // TODO : déléguer l’abonnement ou le désabonnement (instruction.notificationsActives).
-            std::cout << "À implémenter : gestion des notifications à distance.\n";
+            machine.activerNotifications(instruction.notificationsActives);
             break;
         }
     }

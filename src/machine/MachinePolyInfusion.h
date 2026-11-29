@@ -20,4 +20,16 @@
 class MachinePolyInfusion {
 public:
     explicit MachinePolyInfusion(const FabriqueComposants& fabrique);
+
+    void afficherReserves() const;
+    void remplirEau(double quantite);
+    void remplirThe(const std::string& the, double quantite);
+    void activerNotifications(bool actives);
+
+private:
+    void remplir(Reserve& reserve, double quantite);
+
+    AlerteEcran alerteEcran_;
+    NotificationDistante notificationDistante_;
+    GestionnaireReserves reserves_;
 };

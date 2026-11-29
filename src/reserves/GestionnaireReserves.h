@@ -10,4 +10,19 @@
 class GestionnaireReserves {
 public:
     GestionnaireReserves();
+
+    Reserve& eau();
+    Reserve& the(const std::string& identifiant);
+
+    void afficher() const;
+
+    bool verifier(const std::string& identifiantThe, double eauRequise, double theRequis) const;
+
+    void abonner(ObservateurReserve& observateur);
+    void desabonner(ObservateurReserve& observateur);
+
+private:
+    const Reserve& trouver(const std::string& identifiant) const;
+
+    std::vector<std::unique_ptr<Reserve>> reserves_;
 };

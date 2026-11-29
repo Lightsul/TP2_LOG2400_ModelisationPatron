@@ -4,7 +4,7 @@
 #include <utility>
 #include <vector>
 
-class Operation; // déclaration anticipée : évite une inclusion circulaire avec Routine.h
+class Operation;
 
 class IterateurRoutine {
 public:

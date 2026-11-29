@@ -4,5 +4,4 @@
 
 IterateurRoutine::IterateurRoutine(const Operation& racine)
 {
-    // TODO
 }
