@@ -34,8 +34,7 @@ int main(int argc, char* argv[])
     }
     MachinePolyInfusion machine(*fabrique);
 
-    std::cout << "Machine PolyInfusion démarrée : modèle "
-              << (modele == "compact" ? "Compact" : "Pro") << ".\n";
+    std::cout << "Machine PolyInfusion démarrée : modèle " << fabrique->nomModele() << ".\n";
 
     for (std::string ligne; std::cout << "> " << std::flush, std::getline(std::cin, ligne);) {
         const auto instruction = console::analyser(ligne);
@@ -52,10 +51,10 @@ int main(int argc, char* argv[])
             std::cout << "Erreur : " << instruction.erreur << '\n';
             break;
         case console::TypeInstruction::Selection:
-            std::cout << "À implémenter : sélection du thé.\n";
+            machine.selectionner(instruction.the);
             break;
         case console::TypeInstruction::Infuser:
-            std::cout << "À implémenter : préparation du thé.\n";
+            machine.infuser();
             break;
         case console::TypeInstruction::Reserves:
             machine.afficherReserves();

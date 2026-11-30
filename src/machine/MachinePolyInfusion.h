@@ -21,6 +21,8 @@ class MachinePolyInfusion {
 public:
     explicit MachinePolyInfusion(const FabriqueComposants& fabrique);
 
+    void selectionner(const std::string& nomThe);
+    void infuser();
     void afficherReserves() const;
     void remplirEau(double quantite);
     void remplirThe(const std::string& the, double quantite);
@@ -31,5 +33,12 @@ private:
 
     AlerteEcran alerteEcran_;
     NotificationDistante notificationDistante_;
+    // Déclaré avant les distributeurs, ils gardent une référence vers les réserves.
     GestionnaireReserves reserves_;
+    std::unique_ptr<SystemeChauffage> chauffage_;
+    std::unique_ptr<DistributeurEau> distEau_;
+    std::unique_ptr<DistributeurThe> distThe_;
+    ChambreInfusion chambre_;
+    std::map<std::string, std::unique_ptr<ProfilInfusion>> profils_;
+    Reglages reglages_;
 };

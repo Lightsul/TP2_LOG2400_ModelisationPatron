@@ -1,0 +1,63 @@
+> PolyInfusion compact
+Machine PolyInfusion démarrée : modèle Compact.
+
+> selection vert
+Thé sélectionné : vert.
+
+> infuser
+Préparation d’un thé vert.
+Chauffage à 80 °C : 12 secondes simulées.
+Consommation d’eau : 300 mL.
+Consommation de thé vert : 5,5 g.
+Infusion : 120 secondes simulées.
+Service : 250 mL.
+Votre thé est prêt.
+
+> infuser
+Préparation d’un thé vert.
+Chauffage à 80 °C : 12 secondes simulées.
+Consommation d’eau : 300 mL.
+Consommation de thé vert : 5,5 g.
+[Écran] Réserve de thé vert faible : 9 g.
+[Notification distante] Réserve de thé vert faible : 9 g.
+Infusion : 120 secondes simulées.
+Service : 250 mL.
+Votre thé est prêt.
+
+> infuser
+Préparation d’un thé vert.
+Chauffage à 80 °C : 12 secondes simulées.
+Consommation d’eau : 300 mL.
+Consommation de thé vert : 5,5 g.
+Infusion : 120 secondes simulées.
+Service : 250 mL.
+Votre thé est prêt.
+
+> reserves
+Eau : 1100 mL
+Thé vert : 3,5 g
+Thé noir : 20 g
+Thé oolong : 20 g
+
+> remplir vert 1.5
+Ajout de thé vert : 1,5 g.
+
+> reserves
+Eau : 1100 mL
+Thé vert : 5 g
+Thé noir : 20 g
+Thé oolong : 20 g
+
+> infuser
+Erreur : réserve de thé vert insuffisante.
+Quantité requise : 5,5 g. Quantité disponible : 5 g.
+Aucune consommation effectuée.
+
+> reserves
+Eau : 1100 mL
+Thé vert : 5 g
+Thé noir : 20 g
+Thé oolong : 20 g
+
+> q
+Arrêt de PolyInfusion.

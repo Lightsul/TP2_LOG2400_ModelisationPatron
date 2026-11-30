@@ -8,3 +8,12 @@ DistributeurEau::DistributeurEau(Reserve& eau)
     : eau_(eau)
 {
 }
+
+void DistributeurEau::distribuer(double prevue)
+{
+    const double quantite = quantiteReelle(prevue);
+    // Afficher avant de retirer : une alerte de seuil doit apparaître après cette ligne.
+    std::cout << "Consommation " << eau_.complement() << " : " << util::formater(quantite) << " "
+              << eau_.unite() << ".\n";
+    eau_.retirer(quantite);
+}

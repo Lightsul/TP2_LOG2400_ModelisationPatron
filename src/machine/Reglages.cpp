@@ -1,3 +1,11 @@
 #include "machine/Reglages.h"
 
-#include <iostream>
+void Reglages::definirThe(const std::string& nomThe)
+{
+    the_ = nomThe;
+}
+
+const std::string& Reglages::obtenirThe() const
+{
+    return the_;
+}

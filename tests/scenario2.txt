@@ -1,0 +1,140 @@
+> PolyInfusion pro
+Machine PolyInfusion démarrée : modèle Pro.
+
+> selection vert
+Thé sélectionné : vert.
+
+> infuser
+Préparation d’un thé vert.
+Chauffage à 80 °C : 6 secondes simulées.
+Consommation d’eau : 250 mL.
+Consommation de thé vert : 5 g.
+Infusion : 120 secondes simulées.
+Service : 250 mL.
+Votre thé est prêt.
+
+> infuser
+Préparation d’un thé vert.
+Chauffage à 80 °C : 6 secondes simulées.
+Consommation d’eau : 250 mL.
+Consommation de thé vert : 5 g.
+Infusion : 120 secondes simulées.
+Service : 250 mL.
+Votre thé est prêt.
+
+> reserves
+Eau : 1500 mL
+Thé vert : 10 g
+Thé noir : 20 g
+Thé oolong : 20 g
+
+> infuser
+Préparation d’un thé vert.
+Chauffage à 80 °C : 6 secondes simulées.
+Consommation d’eau : 250 mL.
+Consommation de thé vert : 5 g.
+[Écran] Réserve de thé vert faible : 5 g.
+[Notification distante] Réserve de thé vert faible : 5 g.
+Infusion : 120 secondes simulées.
+Service : 250 mL.
+Votre thé est prêt.
+
+> infuser
+Préparation d’un thé vert.
+Chauffage à 80 °C : 6 secondes simulées.
+Consommation d’eau : 250 mL.
+Consommation de thé vert : 5 g.
+Infusion : 120 secondes simulées.
+Service : 250 mL.
+Votre thé est prêt.
+
+> infuser
+Erreur : réserve de thé vert insuffisante.
+Quantité requise : 5 g. Quantité disponible : 0 g.
+Aucune consommation effectuée.
+
+> reserves
+Eau : 1000 mL
+Thé vert : 0 g
+Thé noir : 20 g
+Thé oolong : 20 g
+
+> selection noir
+Thé sélectionné : noir.
+
+> infuser
+Préparation d’un thé noir.
+Chauffage à 95 °C : 7,5 secondes simulées.
+Consommation d’eau : 250 mL.
+Consommation de thé noir : 5 g.
+Infusion : 180 secondes simulées.
+Service : 250 mL.
+Votre thé est prêt.
+
+> infuser
+Préparation d’un thé noir.
+Chauffage à 95 °C : 7,5 secondes simulées.
+Consommation d’eau : 250 mL.
+Consommation de thé noir : 5 g.
+Infusion : 180 secondes simulées.
+Service : 250 mL.
+Votre thé est prêt.
+
+> reserves
+Eau : 500 mL
+Thé vert : 0 g
+Thé noir : 10 g
+Thé oolong : 20 g
+
+> notifications désactiver
+Notifications à distance désactivées.
+
+> selection oolong
+Thé sélectionné : oolong.
+
+> infuser
+Préparation d’un thé oolong.
+Chauffage de l’eau de rinçage à 90 °C : 7 secondes simulées.
+Consommation d’eau : 50 mL.
+[Écran] Réserve d’eau faible : 450 mL.
+Consommation de thé oolong : 5 g.
+Rinçage des feuilles.
+Évacuation de l’eau de rinçage.
+Chauffage de l’eau de préparation à 90 °C : 7 secondes simulées.
+Consommation d’eau : 250 mL.
+Infusion : 90 secondes simulées.
+Service : 250 mL.
+Votre thé est prêt.
+
+> infuser
+Erreur : réserve d’eau insuffisante.
+Quantité requise : 300 mL. Quantité disponible : 200 mL.
+Aucune consommation effectuée.
+
+> reserves
+Eau : 200 mL
+Thé vert : 0 g
+Thé noir : 10 g
+Thé oolong : 15 g
+
+> notifications activer
+Notifications à distance activées.
+
+> remplir eau 300
+Ajout d’eau : 300 mL.
+[Écran] Réserve d’eau de nouveau suffisante : 500 mL.
+[Notification distante] Réserve d’eau de nouveau suffisante : 500 mL.
+
+> remplir vert 10
+Ajout de thé vert : 10 g.
+[Écran] Réserve de thé vert de nouveau suffisante : 10 g.
+[Notification distante] Réserve de thé vert de nouveau suffisante : 10 g.
+
+> reserves
+Eau : 500 mL
+Thé vert : 10 g
+Thé noir : 10 g
+Thé oolong : 15 g
+
+> q
+Arrêt de PolyInfusion.

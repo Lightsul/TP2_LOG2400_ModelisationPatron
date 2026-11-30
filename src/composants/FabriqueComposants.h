@@ -11,4 +11,9 @@
 class FabriqueComposants {
 public:
     virtual ~FabriqueComposants() = default;
+
+    virtual std::unique_ptr<SystemeChauffage> creerChauffage() const = 0;
+    virtual std::unique_ptr<DistributeurEau> creerDistributeurEau(Reserve& reserve) const = 0;
+    virtual std::unique_ptr<DistributeurThe> creerDistributeurThe(GestionnaireReserves& reserves) const = 0;
+    virtual std::string nomModele() const = 0;
 };
