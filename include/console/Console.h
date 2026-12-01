@@ -6,7 +6,8 @@ namespace console {
 
 enum class TypeInstruction {
     Vide, Selection, Infuser, Reserves, RemplirEau, RemplirThe,
-    Notifications, Aide, Quitter, Invalide
+    Notifications, Portions, Configuration, Routine, Apercu, Annuler, Retablir,
+    Aide, Quitter, Invalide
 };
 
 struct Instruction {
@@ -14,6 +15,8 @@ struct Instruction {
     std::string the;
     double quantite = 0.0;
     bool notificationsActives = false;
+    int portions = 0;
+    std::string nom;
     std::string erreur;
 };
 

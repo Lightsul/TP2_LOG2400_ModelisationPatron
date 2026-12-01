@@ -1,15 +1,20 @@
 #pragma once
 
-#include "machine/Reglages.h"
-#include "operations/Operation.h"
+#include "operations/ChangementReglage.h"
 
 #include <string>
 
-class ChangementSelection : public Operation {
+class ChangementSelection : public ChangementReglage {
 public:
     ChangementSelection(Reglages& reglages, std::string the);
 
+    void executer() override;
+    void annuler() override;
+    void retablir() override;
+    std::unique_ptr<Operation> cloner() const override;
+    std::string decrire() const override;
+
 private:
-    Reglages& reglages_;
     std::string nouveauThe_;
+    std::string ancienThe_;
 };

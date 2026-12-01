@@ -21,6 +21,7 @@ add_executable(PolyInfusion
     src/machine/Reglages.cpp
     src/operations/CatalogueRoutines.cpp
     src/operations/ChangementPortions.cpp
+    src/operations/ChangementReglage.cpp
     src/operations/ChangementSelection.cpp
     src/operations/Historique.cpp
     src/operations/IterateurRoutine.cpp

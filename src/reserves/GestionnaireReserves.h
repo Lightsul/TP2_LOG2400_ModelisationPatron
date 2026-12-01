@@ -11,8 +11,8 @@ class GestionnaireReserves {
 public:
     GestionnaireReserves();
 
-    Reserve& eau();
-    Reserve& the(const std::string& identifiant);
+    Reserve& obtenirEau();
+    Reserve& obtenirThe(const std::string& identifiant);
 
     void afficher() const;
 

@@ -37,6 +37,8 @@ file(REMOVE_RECURSE
   "CMakeFiles/PolyInfusion.dir/src/operations/CatalogueRoutines.cpp.o.d"
   "CMakeFiles/PolyInfusion.dir/src/operations/ChangementPortions.cpp.o"
   "CMakeFiles/PolyInfusion.dir/src/operations/ChangementPortions.cpp.o.d"
+  "CMakeFiles/PolyInfusion.dir/src/operations/ChangementReglage.cpp.o"
+  "CMakeFiles/PolyInfusion.dir/src/operations/ChangementReglage.cpp.o.d"
   "CMakeFiles/PolyInfusion.dir/src/operations/ChangementSelection.cpp.o"
   "CMakeFiles/PolyInfusion.dir/src/operations/ChangementSelection.cpp.o.d"
   "CMakeFiles/PolyInfusion.dir/src/operations/Historique.cpp.o"

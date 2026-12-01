@@ -27,6 +27,10 @@ public:
     void remplirEau(double quantite);
     void remplirThe(const std::string& the, double quantite);
     void activerNotifications(bool actives);
+    void reglerPortions(int nombre);
+    void annuler();
+    void retablir();
+    void afficherConfiguration() const;
 
 private:
     void remplir(Reserve& reserve, double quantite);
@@ -41,4 +45,5 @@ private:
     ChambreInfusion chambre_;
     std::map<std::string, std::unique_ptr<ProfilInfusion>> profils_;
     Reglages reglages_;
+    Historique historique_;
 };

@@ -800,6 +800,7 @@ CMakeFiles/PolyInfusion.dir/src/machine/MachinePolyInfusion.cpp.o: \
   /Users/edwin/Documents/PolyMTL/A26/LOG2400/TP2_LOG2400_ModelisationPatron/src/reserves/AlerteEcran.h \
   /Users/edwin/Documents/PolyMTL/A26/LOG2400/TP2_LOG2400_ModelisationPatron/src/reserves/NotificationDistante.h \
   /Users/edwin/Documents/PolyMTL/A26/LOG2400/TP2_LOG2400_ModelisationPatron/src/operations/ChangementPortions.h \
+  /Users/edwin/Documents/PolyMTL/A26/LOG2400/TP2_LOG2400_ModelisationPatron/src/operations/ChangementReglage.h \
   /Users/edwin/Documents/PolyMTL/A26/LOG2400/TP2_LOG2400_ModelisationPatron/src/operations/ChangementSelection.h \
   /Users/edwin/Documents/PolyMTL/A26/LOG2400/TP2_LOG2400_ModelisationPatron/src/profils/ProfilInfusionDirecte.h \
   /Users/edwin/Documents/PolyMTL/A26/LOG2400/TP2_LOG2400_ModelisationPatron/src/profils/ProfilInfusionRincage.h \

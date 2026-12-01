@@ -68,6 +68,24 @@ int main(int argc, char* argv[])
         case console::TypeInstruction::Notifications:
             machine.activerNotifications(instruction.notificationsActives);
             break;
+        case console::TypeInstruction::Portions:
+            machine.reglerPortions(instruction.portions);
+            break;
+        case console::TypeInstruction::Configuration:
+            machine.afficherConfiguration();
+            break;
+        case console::TypeInstruction::Annuler:
+            machine.annuler();
+            break;
+        case console::TypeInstruction::Retablir:
+            machine.retablir();
+            break;
+        case console::TypeInstruction::Routine:
+            std::cout << "À implémenter : routine " << instruction.nom << ".\n";
+            break;
+        case console::TypeInstruction::Apercu:
+            std::cout << "À implémenter : aperçu " << instruction.nom << ".\n";
+            break;
         }
     }
     std::cout << "\nArrêt de PolyInfusion.\n";

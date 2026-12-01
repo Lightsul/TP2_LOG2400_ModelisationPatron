@@ -12,7 +12,7 @@
 
 MachinePolyInfusion::MachinePolyInfusion(const FabriqueComposants& fabrique)
     : chauffage_(fabrique.creerChauffage())
-    , distEau_(fabrique.creerDistributeurEau(reserves_.eau()))
+    , distEau_(fabrique.creerDistributeurEau(reserves_.obtenirEau()))
     , distThe_(fabrique.creerDistributeurThe(reserves_))
 {
     profils_["vert"] = std::make_unique<ProfilInfusionDirecte>("vert", 5, 250, 80, 120);
@@ -25,8 +25,27 @@ MachinePolyInfusion::MachinePolyInfusion(const FabriqueComposants& fabrique)
 
 void MachinePolyInfusion::selectionner(const std::string& nomThe)
 {
-    reglages_.definirThe(nomThe);
-    std::cout << "Thé sélectionné : " << nomThe << ".\n";
+    historique_.executer(std::make_unique<ChangementSelection>(reglages_, nomThe));
+}
+
+void MachinePolyInfusion::reglerPortions(int nombre)
+{
+    historique_.executer(std::make_unique<ChangementPortions>(reglages_, nombre));
+}
+
+void MachinePolyInfusion::annuler()
+{
+    historique_.annuler();
+}
+
+void MachinePolyInfusion::retablir()
+{
+    historique_.retablir();
+}
+
+void MachinePolyInfusion::afficherConfiguration() const
+{
+    reglages_.afficher();
 }
 
 void MachinePolyInfusion::infuser()
@@ -53,18 +72,18 @@ void MachinePolyInfusion::afficherReserves() const
 
 void MachinePolyInfusion::remplirThe(const std::string& the, double quantite)
 {
-    remplir(reserves_.the(the), quantite);
+    remplir(reserves_.obtenirThe(the), quantite);
 }
 
 void MachinePolyInfusion::remplirEau(double quantite)
 {
-    remplir(reserves_.eau(), quantite);
+    remplir(reserves_.obtenirEau(), quantite);
 }
 
 void MachinePolyInfusion::remplir(Reserve& reserve, double quantite)
 {
-    std::cout << "Ajout " << reserve.complement() << " : " << util::formater(quantite) << " "
-              << reserve.unite() << ".\n";
+    std::cout << "Ajout " << reserve.obtenirComplement() << " : " << util::formater(quantite) << " "
+              << reserve.obtenirUnite() << ".\n";
     reserve.ajouter(quantite);
 }
 

@@ -585,6 +585,30 @@ src/operations/ChangementPortions.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/PolyInfusion.dir/build.make CMakeFiles/PolyInfusion.dir/src/operations/ChangementPortions.cpp.s
 .PHONY : src/operations/ChangementPortions.cpp.s
 
+src/operations/ChangementReglage.o: src/operations/ChangementReglage.cpp.o
+.PHONY : src/operations/ChangementReglage.o
+
+# target to build an object file
+src/operations/ChangementReglage.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/PolyInfusion.dir/build.make CMakeFiles/PolyInfusion.dir/src/operations/ChangementReglage.cpp.o
+.PHONY : src/operations/ChangementReglage.cpp.o
+
+src/operations/ChangementReglage.i: src/operations/ChangementReglage.cpp.i
+.PHONY : src/operations/ChangementReglage.i
+
+# target to preprocess a source file
+src/operations/ChangementReglage.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/PolyInfusion.dir/build.make CMakeFiles/PolyInfusion.dir/src/operations/ChangementReglage.cpp.i
+.PHONY : src/operations/ChangementReglage.cpp.i
+
+src/operations/ChangementReglage.s: src/operations/ChangementReglage.cpp.s
+.PHONY : src/operations/ChangementReglage.s
+
+# target to generate assembly for a file
+src/operations/ChangementReglage.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/PolyInfusion.dir/build.make CMakeFiles/PolyInfusion.dir/src/operations/ChangementReglage.cpp.s
+.PHONY : src/operations/ChangementReglage.cpp.s
+
 src/operations/ChangementSelection.o: src/operations/ChangementSelection.cpp.o
 .PHONY : src/operations/ChangementSelection.o
 
@@ -1035,6 +1059,9 @@ help:
 	@echo "... src/operations/ChangementPortions.o"
 	@echo "... src/operations/ChangementPortions.i"
 	@echo "... src/operations/ChangementPortions.s"
+	@echo "... src/operations/ChangementReglage.o"
+	@echo "... src/operations/ChangementReglage.i"
+	@echo "... src/operations/ChangementReglage.s"
 	@echo "... src/operations/ChangementSelection.o"
 	@echo "... src/operations/ChangementSelection.i"
 	@echo "... src/operations/ChangementSelection.s"

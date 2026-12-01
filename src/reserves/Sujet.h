@@ -12,7 +12,7 @@ class Sujet {
     void detacher(ObservateurReserve& observateur);
 
     protected:
-    virtual void avertir() = 0;
+    virtual void notifier() = 0;
 
     std::vector<ObservateurReserve*> observateurs_;
 };

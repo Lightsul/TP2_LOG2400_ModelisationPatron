@@ -1,6 +1,7 @@
 CMakeFiles/PolyInfusion.dir/src/operations/ChangementSelection.cpp.o: \
   /Users/edwin/Documents/PolyMTL/A26/LOG2400/TP2_LOG2400_ModelisationPatron/src/operations/ChangementSelection.cpp \
   /Users/edwin/Documents/PolyMTL/A26/LOG2400/TP2_LOG2400_ModelisationPatron/src/operations/ChangementSelection.h \
+  /Users/edwin/Documents/PolyMTL/A26/LOG2400/TP2_LOG2400_ModelisationPatron/src/operations/ChangementReglage.h \
   /Users/edwin/Documents/PolyMTL/A26/LOG2400/TP2_LOG2400_ModelisationPatron/src/machine/Reglages.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/string \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__algorithm/max.h \

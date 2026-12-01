@@ -1,0 +1,78 @@
+> PolyInfusion pro
+Machine PolyInfusion démarrée : modèle Pro.
+
+> configuration
+Thé sélectionné : aucun.
+Nombre de portions : 1.
+
+> undo
+Erreur : aucune opération à annuler.
+
+> redo
+Erreur : aucune opération à rétablir.
+
+> selection vert
+Thé sélectionné : vert.
+
+> portions 2
+Nombre de portions : 2.
+
+> undo
+Opération annulée.
+
+> configuration
+Thé sélectionné : vert.
+Nombre de portions : 1.
+
+> undo
+Opération annulée.
+
+> configuration
+Thé sélectionné : aucun.
+Nombre de portions : 1.
+
+> infuser
+Erreur : aucun thé sélectionné.
+
+> redo
+Opération rétablie.
+
+> configuration
+Thé sélectionné : vert.
+Nombre de portions : 1.
+
+> redo
+Opération rétablie.
+
+> configuration
+Thé sélectionné : vert.
+Nombre de portions : 2.
+
+> undo
+Opération annulée.
+
+> portions 0
+Erreur : le nombre de portions doit être un entier strictement positif.
+
+> redo
+Opération rétablie.
+
+> configuration
+Thé sélectionné : vert.
+Nombre de portions : 2.
+
+> undo
+Opération annulée.
+
+> selection noir
+Thé sélectionné : noir.
+
+> redo
+Erreur : aucune opération à rétablir.
+
+> configuration
+Thé sélectionné : noir.
+Nombre de portions : 1.
+
+> q
+Arrêt de PolyInfusion.

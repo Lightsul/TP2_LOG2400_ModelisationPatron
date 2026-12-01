@@ -785,4 +785,5 @@ CMakeFiles/PolyInfusion.dir/src/operations/CatalogueRoutines.cpp.o: \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__functional/not_fn.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__functional/perfect_forward.h \
   /Users/edwin/Documents/PolyMTL/A26/LOG2400/TP2_LOG2400_ModelisationPatron/src/operations/ChangementPortions.h \
+  /Users/edwin/Documents/PolyMTL/A26/LOG2400/TP2_LOG2400_ModelisationPatron/src/operations/ChangementReglage.h \
   /Users/edwin/Documents/PolyMTL/A26/LOG2400/TP2_LOG2400_ModelisationPatron/src/operations/ChangementSelection.h

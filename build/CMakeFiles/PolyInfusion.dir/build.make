@@ -338,10 +338,24 @@ CMakeFiles/PolyInfusion.dir/src/operations/ChangementPortions.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/PolyInfusion.dir/src/operations/ChangementPortions.cpp.s"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/edwin/Documents/PolyMTL/A26/LOG2400/TP2_LOG2400_ModelisationPatron/src/operations/ChangementPortions.cpp -o CMakeFiles/PolyInfusion.dir/src/operations/ChangementPortions.cpp.s
 
+CMakeFiles/PolyInfusion.dir/src/operations/ChangementReglage.cpp.o: CMakeFiles/PolyInfusion.dir/flags.make
+CMakeFiles/PolyInfusion.dir/src/operations/ChangementReglage.cpp.o: /Users/edwin/Documents/PolyMTL/A26/LOG2400/TP2_LOG2400_ModelisationPatron/src/operations/ChangementReglage.cpp
+CMakeFiles/PolyInfusion.dir/src/operations/ChangementReglage.cpp.o: CMakeFiles/PolyInfusion.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/edwin/Documents/PolyMTL/A26/LOG2400/TP2_LOG2400_ModelisationPatron/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_20) "Building CXX object CMakeFiles/PolyInfusion.dir/src/operations/ChangementReglage.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/PolyInfusion.dir/src/operations/ChangementReglage.cpp.o -MF CMakeFiles/PolyInfusion.dir/src/operations/ChangementReglage.cpp.o.d -o CMakeFiles/PolyInfusion.dir/src/operations/ChangementReglage.cpp.o -c /Users/edwin/Documents/PolyMTL/A26/LOG2400/TP2_LOG2400_ModelisationPatron/src/operations/ChangementReglage.cpp
+
+CMakeFiles/PolyInfusion.dir/src/operations/ChangementReglage.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/PolyInfusion.dir/src/operations/ChangementReglage.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/edwin/Documents/PolyMTL/A26/LOG2400/TP2_LOG2400_ModelisationPatron/src/operations/ChangementReglage.cpp > CMakeFiles/PolyInfusion.dir/src/operations/ChangementReglage.cpp.i
+
+CMakeFiles/PolyInfusion.dir/src/operations/ChangementReglage.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/PolyInfusion.dir/src/operations/ChangementReglage.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/edwin/Documents/PolyMTL/A26/LOG2400/TP2_LOG2400_ModelisationPatron/src/operations/ChangementReglage.cpp -o CMakeFiles/PolyInfusion.dir/src/operations/ChangementReglage.cpp.s
+
 CMakeFiles/PolyInfusion.dir/src/operations/ChangementSelection.cpp.o: CMakeFiles/PolyInfusion.dir/flags.make
 CMakeFiles/PolyInfusion.dir/src/operations/ChangementSelection.cpp.o: /Users/edwin/Documents/PolyMTL/A26/LOG2400/TP2_LOG2400_ModelisationPatron/src/operations/ChangementSelection.cpp
 CMakeFiles/PolyInfusion.dir/src/operations/ChangementSelection.cpp.o: CMakeFiles/PolyInfusion.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/edwin/Documents/PolyMTL/A26/LOG2400/TP2_LOG2400_ModelisationPatron/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_20) "Building CXX object CMakeFiles/PolyInfusion.dir/src/operations/ChangementSelection.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/edwin/Documents/PolyMTL/A26/LOG2400/TP2_LOG2400_ModelisationPatron/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_21) "Building CXX object CMakeFiles/PolyInfusion.dir/src/operations/ChangementSelection.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/PolyInfusion.dir/src/operations/ChangementSelection.cpp.o -MF CMakeFiles/PolyInfusion.dir/src/operations/ChangementSelection.cpp.o.d -o CMakeFiles/PolyInfusion.dir/src/operations/ChangementSelection.cpp.o -c /Users/edwin/Documents/PolyMTL/A26/LOG2400/TP2_LOG2400_ModelisationPatron/src/operations/ChangementSelection.cpp
 
 CMakeFiles/PolyInfusion.dir/src/operations/ChangementSelection.cpp.i: cmake_force
@@ -355,7 +369,7 @@ CMakeFiles/PolyInfusion.dir/src/operations/ChangementSelection.cpp.s: cmake_forc
 CMakeFiles/PolyInfusion.dir/src/operations/Historique.cpp.o: CMakeFiles/PolyInfusion.dir/flags.make
 CMakeFiles/PolyInfusion.dir/src/operations/Historique.cpp.o: /Users/edwin/Documents/PolyMTL/A26/LOG2400/TP2_LOG2400_ModelisationPatron/src/operations/Historique.cpp
 CMakeFiles/PolyInfusion.dir/src/operations/Historique.cpp.o: CMakeFiles/PolyInfusion.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/edwin/Documents/PolyMTL/A26/LOG2400/TP2_LOG2400_ModelisationPatron/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_21) "Building CXX object CMakeFiles/PolyInfusion.dir/src/operations/Historique.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/edwin/Documents/PolyMTL/A26/LOG2400/TP2_LOG2400_ModelisationPatron/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_22) "Building CXX object CMakeFiles/PolyInfusion.dir/src/operations/Historique.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/PolyInfusion.dir/src/operations/Historique.cpp.o -MF CMakeFiles/PolyInfusion.dir/src/operations/Historique.cpp.o.d -o CMakeFiles/PolyInfusion.dir/src/operations/Historique.cpp.o -c /Users/edwin/Documents/PolyMTL/A26/LOG2400/TP2_LOG2400_ModelisationPatron/src/operations/Historique.cpp
 
 CMakeFiles/PolyInfusion.dir/src/operations/Historique.cpp.i: cmake_force
@@ -369,7 +383,7 @@ CMakeFiles/PolyInfusion.dir/src/operations/Historique.cpp.s: cmake_force
 CMakeFiles/PolyInfusion.dir/src/operations/IterateurRoutine.cpp.o: CMakeFiles/PolyInfusion.dir/flags.make
 CMakeFiles/PolyInfusion.dir/src/operations/IterateurRoutine.cpp.o: /Users/edwin/Documents/PolyMTL/A26/LOG2400/TP2_LOG2400_ModelisationPatron/src/operations/IterateurRoutine.cpp
 CMakeFiles/PolyInfusion.dir/src/operations/IterateurRoutine.cpp.o: CMakeFiles/PolyInfusion.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/edwin/Documents/PolyMTL/A26/LOG2400/TP2_LOG2400_ModelisationPatron/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_22) "Building CXX object CMakeFiles/PolyInfusion.dir/src/operations/IterateurRoutine.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/edwin/Documents/PolyMTL/A26/LOG2400/TP2_LOG2400_ModelisationPatron/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_23) "Building CXX object CMakeFiles/PolyInfusion.dir/src/operations/IterateurRoutine.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/PolyInfusion.dir/src/operations/IterateurRoutine.cpp.o -MF CMakeFiles/PolyInfusion.dir/src/operations/IterateurRoutine.cpp.o.d -o CMakeFiles/PolyInfusion.dir/src/operations/IterateurRoutine.cpp.o -c /Users/edwin/Documents/PolyMTL/A26/LOG2400/TP2_LOG2400_ModelisationPatron/src/operations/IterateurRoutine.cpp
 
 CMakeFiles/PolyInfusion.dir/src/operations/IterateurRoutine.cpp.i: cmake_force
@@ -383,7 +397,7 @@ CMakeFiles/PolyInfusion.dir/src/operations/IterateurRoutine.cpp.s: cmake_force
 CMakeFiles/PolyInfusion.dir/src/operations/Operation.cpp.o: CMakeFiles/PolyInfusion.dir/flags.make
 CMakeFiles/PolyInfusion.dir/src/operations/Operation.cpp.o: /Users/edwin/Documents/PolyMTL/A26/LOG2400/TP2_LOG2400_ModelisationPatron/src/operations/Operation.cpp
 CMakeFiles/PolyInfusion.dir/src/operations/Operation.cpp.o: CMakeFiles/PolyInfusion.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/edwin/Documents/PolyMTL/A26/LOG2400/TP2_LOG2400_ModelisationPatron/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_23) "Building CXX object CMakeFiles/PolyInfusion.dir/src/operations/Operation.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/edwin/Documents/PolyMTL/A26/LOG2400/TP2_LOG2400_ModelisationPatron/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_24) "Building CXX object CMakeFiles/PolyInfusion.dir/src/operations/Operation.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/PolyInfusion.dir/src/operations/Operation.cpp.o -MF CMakeFiles/PolyInfusion.dir/src/operations/Operation.cpp.o.d -o CMakeFiles/PolyInfusion.dir/src/operations/Operation.cpp.o -c /Users/edwin/Documents/PolyMTL/A26/LOG2400/TP2_LOG2400_ModelisationPatron/src/operations/Operation.cpp
 
 CMakeFiles/PolyInfusion.dir/src/operations/Operation.cpp.i: cmake_force
@@ -397,7 +411,7 @@ CMakeFiles/PolyInfusion.dir/src/operations/Operation.cpp.s: cmake_force
 CMakeFiles/PolyInfusion.dir/src/operations/Routine.cpp.o: CMakeFiles/PolyInfusion.dir/flags.make
 CMakeFiles/PolyInfusion.dir/src/operations/Routine.cpp.o: /Users/edwin/Documents/PolyMTL/A26/LOG2400/TP2_LOG2400_ModelisationPatron/src/operations/Routine.cpp
 CMakeFiles/PolyInfusion.dir/src/operations/Routine.cpp.o: CMakeFiles/PolyInfusion.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/edwin/Documents/PolyMTL/A26/LOG2400/TP2_LOG2400_ModelisationPatron/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_24) "Building CXX object CMakeFiles/PolyInfusion.dir/src/operations/Routine.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/edwin/Documents/PolyMTL/A26/LOG2400/TP2_LOG2400_ModelisationPatron/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_25) "Building CXX object CMakeFiles/PolyInfusion.dir/src/operations/Routine.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/PolyInfusion.dir/src/operations/Routine.cpp.o -MF CMakeFiles/PolyInfusion.dir/src/operations/Routine.cpp.o.d -o CMakeFiles/PolyInfusion.dir/src/operations/Routine.cpp.o -c /Users/edwin/Documents/PolyMTL/A26/LOG2400/TP2_LOG2400_ModelisationPatron/src/operations/Routine.cpp
 
 CMakeFiles/PolyInfusion.dir/src/operations/Routine.cpp.i: cmake_force
@@ -411,7 +425,7 @@ CMakeFiles/PolyInfusion.dir/src/operations/Routine.cpp.s: cmake_force
 CMakeFiles/PolyInfusion.dir/src/profils/Besoins.cpp.o: CMakeFiles/PolyInfusion.dir/flags.make
 CMakeFiles/PolyInfusion.dir/src/profils/Besoins.cpp.o: /Users/edwin/Documents/PolyMTL/A26/LOG2400/TP2_LOG2400_ModelisationPatron/src/profils/Besoins.cpp
 CMakeFiles/PolyInfusion.dir/src/profils/Besoins.cpp.o: CMakeFiles/PolyInfusion.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/edwin/Documents/PolyMTL/A26/LOG2400/TP2_LOG2400_ModelisationPatron/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_25) "Building CXX object CMakeFiles/PolyInfusion.dir/src/profils/Besoins.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/edwin/Documents/PolyMTL/A26/LOG2400/TP2_LOG2400_ModelisationPatron/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_26) "Building CXX object CMakeFiles/PolyInfusion.dir/src/profils/Besoins.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/PolyInfusion.dir/src/profils/Besoins.cpp.o -MF CMakeFiles/PolyInfusion.dir/src/profils/Besoins.cpp.o.d -o CMakeFiles/PolyInfusion.dir/src/profils/Besoins.cpp.o -c /Users/edwin/Documents/PolyMTL/A26/LOG2400/TP2_LOG2400_ModelisationPatron/src/profils/Besoins.cpp
 
 CMakeFiles/PolyInfusion.dir/src/profils/Besoins.cpp.i: cmake_force
@@ -425,7 +439,7 @@ CMakeFiles/PolyInfusion.dir/src/profils/Besoins.cpp.s: cmake_force
 CMakeFiles/PolyInfusion.dir/src/profils/ProfilInfusion.cpp.o: CMakeFiles/PolyInfusion.dir/flags.make
 CMakeFiles/PolyInfusion.dir/src/profils/ProfilInfusion.cpp.o: /Users/edwin/Documents/PolyMTL/A26/LOG2400/TP2_LOG2400_ModelisationPatron/src/profils/ProfilInfusion.cpp
 CMakeFiles/PolyInfusion.dir/src/profils/ProfilInfusion.cpp.o: CMakeFiles/PolyInfusion.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/edwin/Documents/PolyMTL/A26/LOG2400/TP2_LOG2400_ModelisationPatron/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_26) "Building CXX object CMakeFiles/PolyInfusion.dir/src/profils/ProfilInfusion.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/edwin/Documents/PolyMTL/A26/LOG2400/TP2_LOG2400_ModelisationPatron/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_27) "Building CXX object CMakeFiles/PolyInfusion.dir/src/profils/ProfilInfusion.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/PolyInfusion.dir/src/profils/ProfilInfusion.cpp.o -MF CMakeFiles/PolyInfusion.dir/src/profils/ProfilInfusion.cpp.o.d -o CMakeFiles/PolyInfusion.dir/src/profils/ProfilInfusion.cpp.o -c /Users/edwin/Documents/PolyMTL/A26/LOG2400/TP2_LOG2400_ModelisationPatron/src/profils/ProfilInfusion.cpp
 
 CMakeFiles/PolyInfusion.dir/src/profils/ProfilInfusion.cpp.i: cmake_force
@@ -439,7 +453,7 @@ CMakeFiles/PolyInfusion.dir/src/profils/ProfilInfusion.cpp.s: cmake_force
 CMakeFiles/PolyInfusion.dir/src/profils/ProfilInfusionDirecte.cpp.o: CMakeFiles/PolyInfusion.dir/flags.make
 CMakeFiles/PolyInfusion.dir/src/profils/ProfilInfusionDirecte.cpp.o: /Users/edwin/Documents/PolyMTL/A26/LOG2400/TP2_LOG2400_ModelisationPatron/src/profils/ProfilInfusionDirecte.cpp
 CMakeFiles/PolyInfusion.dir/src/profils/ProfilInfusionDirecte.cpp.o: CMakeFiles/PolyInfusion.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/edwin/Documents/PolyMTL/A26/LOG2400/TP2_LOG2400_ModelisationPatron/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_27) "Building CXX object CMakeFiles/PolyInfusion.dir/src/profils/ProfilInfusionDirecte.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/edwin/Documents/PolyMTL/A26/LOG2400/TP2_LOG2400_ModelisationPatron/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_28) "Building CXX object CMakeFiles/PolyInfusion.dir/src/profils/ProfilInfusionDirecte.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/PolyInfusion.dir/src/profils/ProfilInfusionDirecte.cpp.o -MF CMakeFiles/PolyInfusion.dir/src/profils/ProfilInfusionDirecte.cpp.o.d -o CMakeFiles/PolyInfusion.dir/src/profils/ProfilInfusionDirecte.cpp.o -c /Users/edwin/Documents/PolyMTL/A26/LOG2400/TP2_LOG2400_ModelisationPatron/src/profils/ProfilInfusionDirecte.cpp
 
 CMakeFiles/PolyInfusion.dir/src/profils/ProfilInfusionDirecte.cpp.i: cmake_force
@@ -453,7 +467,7 @@ CMakeFiles/PolyInfusion.dir/src/profils/ProfilInfusionDirecte.cpp.s: cmake_force
 CMakeFiles/PolyInfusion.dir/src/profils/ProfilInfusionRincage.cpp.o: CMakeFiles/PolyInfusion.dir/flags.make
 CMakeFiles/PolyInfusion.dir/src/profils/ProfilInfusionRincage.cpp.o: /Users/edwin/Documents/PolyMTL/A26/LOG2400/TP2_LOG2400_ModelisationPatron/src/profils/ProfilInfusionRincage.cpp
 CMakeFiles/PolyInfusion.dir/src/profils/ProfilInfusionRincage.cpp.o: CMakeFiles/PolyInfusion.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/edwin/Documents/PolyMTL/A26/LOG2400/TP2_LOG2400_ModelisationPatron/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_28) "Building CXX object CMakeFiles/PolyInfusion.dir/src/profils/ProfilInfusionRincage.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/edwin/Documents/PolyMTL/A26/LOG2400/TP2_LOG2400_ModelisationPatron/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_29) "Building CXX object CMakeFiles/PolyInfusion.dir/src/profils/ProfilInfusionRincage.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/PolyInfusion.dir/src/profils/ProfilInfusionRincage.cpp.o -MF CMakeFiles/PolyInfusion.dir/src/profils/ProfilInfusionRincage.cpp.o.d -o CMakeFiles/PolyInfusion.dir/src/profils/ProfilInfusionRincage.cpp.o -c /Users/edwin/Documents/PolyMTL/A26/LOG2400/TP2_LOG2400_ModelisationPatron/src/profils/ProfilInfusionRincage.cpp
 
 CMakeFiles/PolyInfusion.dir/src/profils/ProfilInfusionRincage.cpp.i: cmake_force
@@ -467,7 +481,7 @@ CMakeFiles/PolyInfusion.dir/src/profils/ProfilInfusionRincage.cpp.s: cmake_force
 CMakeFiles/PolyInfusion.dir/src/reserves/AlerteEcran.cpp.o: CMakeFiles/PolyInfusion.dir/flags.make
 CMakeFiles/PolyInfusion.dir/src/reserves/AlerteEcran.cpp.o: /Users/edwin/Documents/PolyMTL/A26/LOG2400/TP2_LOG2400_ModelisationPatron/src/reserves/AlerteEcran.cpp
 CMakeFiles/PolyInfusion.dir/src/reserves/AlerteEcran.cpp.o: CMakeFiles/PolyInfusion.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/edwin/Documents/PolyMTL/A26/LOG2400/TP2_LOG2400_ModelisationPatron/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_29) "Building CXX object CMakeFiles/PolyInfusion.dir/src/reserves/AlerteEcran.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/edwin/Documents/PolyMTL/A26/LOG2400/TP2_LOG2400_ModelisationPatron/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_30) "Building CXX object CMakeFiles/PolyInfusion.dir/src/reserves/AlerteEcran.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/PolyInfusion.dir/src/reserves/AlerteEcran.cpp.o -MF CMakeFiles/PolyInfusion.dir/src/reserves/AlerteEcran.cpp.o.d -o CMakeFiles/PolyInfusion.dir/src/reserves/AlerteEcran.cpp.o -c /Users/edwin/Documents/PolyMTL/A26/LOG2400/TP2_LOG2400_ModelisationPatron/src/reserves/AlerteEcran.cpp
 
 CMakeFiles/PolyInfusion.dir/src/reserves/AlerteEcran.cpp.i: cmake_force
@@ -481,7 +495,7 @@ CMakeFiles/PolyInfusion.dir/src/reserves/AlerteEcran.cpp.s: cmake_force
 CMakeFiles/PolyInfusion.dir/src/reserves/GestionnaireReserves.cpp.o: CMakeFiles/PolyInfusion.dir/flags.make
 CMakeFiles/PolyInfusion.dir/src/reserves/GestionnaireReserves.cpp.o: /Users/edwin/Documents/PolyMTL/A26/LOG2400/TP2_LOG2400_ModelisationPatron/src/reserves/GestionnaireReserves.cpp
 CMakeFiles/PolyInfusion.dir/src/reserves/GestionnaireReserves.cpp.o: CMakeFiles/PolyInfusion.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/edwin/Documents/PolyMTL/A26/LOG2400/TP2_LOG2400_ModelisationPatron/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_30) "Building CXX object CMakeFiles/PolyInfusion.dir/src/reserves/GestionnaireReserves.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/edwin/Documents/PolyMTL/A26/LOG2400/TP2_LOG2400_ModelisationPatron/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_31) "Building CXX object CMakeFiles/PolyInfusion.dir/src/reserves/GestionnaireReserves.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/PolyInfusion.dir/src/reserves/GestionnaireReserves.cpp.o -MF CMakeFiles/PolyInfusion.dir/src/reserves/GestionnaireReserves.cpp.o.d -o CMakeFiles/PolyInfusion.dir/src/reserves/GestionnaireReserves.cpp.o -c /Users/edwin/Documents/PolyMTL/A26/LOG2400/TP2_LOG2400_ModelisationPatron/src/reserves/GestionnaireReserves.cpp
 
 CMakeFiles/PolyInfusion.dir/src/reserves/GestionnaireReserves.cpp.i: cmake_force
@@ -495,7 +509,7 @@ CMakeFiles/PolyInfusion.dir/src/reserves/GestionnaireReserves.cpp.s: cmake_force
 CMakeFiles/PolyInfusion.dir/src/reserves/NotificationDistante.cpp.o: CMakeFiles/PolyInfusion.dir/flags.make
 CMakeFiles/PolyInfusion.dir/src/reserves/NotificationDistante.cpp.o: /Users/edwin/Documents/PolyMTL/A26/LOG2400/TP2_LOG2400_ModelisationPatron/src/reserves/NotificationDistante.cpp
 CMakeFiles/PolyInfusion.dir/src/reserves/NotificationDistante.cpp.o: CMakeFiles/PolyInfusion.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/edwin/Documents/PolyMTL/A26/LOG2400/TP2_LOG2400_ModelisationPatron/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_31) "Building CXX object CMakeFiles/PolyInfusion.dir/src/reserves/NotificationDistante.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/edwin/Documents/PolyMTL/A26/LOG2400/TP2_LOG2400_ModelisationPatron/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_32) "Building CXX object CMakeFiles/PolyInfusion.dir/src/reserves/NotificationDistante.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/PolyInfusion.dir/src/reserves/NotificationDistante.cpp.o -MF CMakeFiles/PolyInfusion.dir/src/reserves/NotificationDistante.cpp.o.d -o CMakeFiles/PolyInfusion.dir/src/reserves/NotificationDistante.cpp.o -c /Users/edwin/Documents/PolyMTL/A26/LOG2400/TP2_LOG2400_ModelisationPatron/src/reserves/NotificationDistante.cpp
 
 CMakeFiles/PolyInfusion.dir/src/reserves/NotificationDistante.cpp.i: cmake_force
@@ -509,7 +523,7 @@ CMakeFiles/PolyInfusion.dir/src/reserves/NotificationDistante.cpp.s: cmake_force
 CMakeFiles/PolyInfusion.dir/src/reserves/ObservateurReserve.cpp.o: CMakeFiles/PolyInfusion.dir/flags.make
 CMakeFiles/PolyInfusion.dir/src/reserves/ObservateurReserve.cpp.o: /Users/edwin/Documents/PolyMTL/A26/LOG2400/TP2_LOG2400_ModelisationPatron/src/reserves/ObservateurReserve.cpp
 CMakeFiles/PolyInfusion.dir/src/reserves/ObservateurReserve.cpp.o: CMakeFiles/PolyInfusion.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/edwin/Documents/PolyMTL/A26/LOG2400/TP2_LOG2400_ModelisationPatron/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_32) "Building CXX object CMakeFiles/PolyInfusion.dir/src/reserves/ObservateurReserve.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/edwin/Documents/PolyMTL/A26/LOG2400/TP2_LOG2400_ModelisationPatron/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_33) "Building CXX object CMakeFiles/PolyInfusion.dir/src/reserves/ObservateurReserve.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/PolyInfusion.dir/src/reserves/ObservateurReserve.cpp.o -MF CMakeFiles/PolyInfusion.dir/src/reserves/ObservateurReserve.cpp.o.d -o CMakeFiles/PolyInfusion.dir/src/reserves/ObservateurReserve.cpp.o -c /Users/edwin/Documents/PolyMTL/A26/LOG2400/TP2_LOG2400_ModelisationPatron/src/reserves/ObservateurReserve.cpp
 
 CMakeFiles/PolyInfusion.dir/src/reserves/ObservateurReserve.cpp.i: cmake_force
@@ -523,7 +537,7 @@ CMakeFiles/PolyInfusion.dir/src/reserves/ObservateurReserve.cpp.s: cmake_force
 CMakeFiles/PolyInfusion.dir/src/reserves/Reserve.cpp.o: CMakeFiles/PolyInfusion.dir/flags.make
 CMakeFiles/PolyInfusion.dir/src/reserves/Reserve.cpp.o: /Users/edwin/Documents/PolyMTL/A26/LOG2400/TP2_LOG2400_ModelisationPatron/src/reserves/Reserve.cpp
 CMakeFiles/PolyInfusion.dir/src/reserves/Reserve.cpp.o: CMakeFiles/PolyInfusion.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/edwin/Documents/PolyMTL/A26/LOG2400/TP2_LOG2400_ModelisationPatron/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_33) "Building CXX object CMakeFiles/PolyInfusion.dir/src/reserves/Reserve.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/edwin/Documents/PolyMTL/A26/LOG2400/TP2_LOG2400_ModelisationPatron/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_34) "Building CXX object CMakeFiles/PolyInfusion.dir/src/reserves/Reserve.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/PolyInfusion.dir/src/reserves/Reserve.cpp.o -MF CMakeFiles/PolyInfusion.dir/src/reserves/Reserve.cpp.o.d -o CMakeFiles/PolyInfusion.dir/src/reserves/Reserve.cpp.o -c /Users/edwin/Documents/PolyMTL/A26/LOG2400/TP2_LOG2400_ModelisationPatron/src/reserves/Reserve.cpp
 
 CMakeFiles/PolyInfusion.dir/src/reserves/Reserve.cpp.i: cmake_force
@@ -537,7 +551,7 @@ CMakeFiles/PolyInfusion.dir/src/reserves/Reserve.cpp.s: cmake_force
 CMakeFiles/PolyInfusion.dir/src/reserves/Sujet.cpp.o: CMakeFiles/PolyInfusion.dir/flags.make
 CMakeFiles/PolyInfusion.dir/src/reserves/Sujet.cpp.o: /Users/edwin/Documents/PolyMTL/A26/LOG2400/TP2_LOG2400_ModelisationPatron/src/reserves/Sujet.cpp
 CMakeFiles/PolyInfusion.dir/src/reserves/Sujet.cpp.o: CMakeFiles/PolyInfusion.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/edwin/Documents/PolyMTL/A26/LOG2400/TP2_LOG2400_ModelisationPatron/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_34) "Building CXX object CMakeFiles/PolyInfusion.dir/src/reserves/Sujet.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/edwin/Documents/PolyMTL/A26/LOG2400/TP2_LOG2400_ModelisationPatron/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_35) "Building CXX object CMakeFiles/PolyInfusion.dir/src/reserves/Sujet.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/PolyInfusion.dir/src/reserves/Sujet.cpp.o -MF CMakeFiles/PolyInfusion.dir/src/reserves/Sujet.cpp.o.d -o CMakeFiles/PolyInfusion.dir/src/reserves/Sujet.cpp.o -c /Users/edwin/Documents/PolyMTL/A26/LOG2400/TP2_LOG2400_ModelisationPatron/src/reserves/Sujet.cpp
 
 CMakeFiles/PolyInfusion.dir/src/reserves/Sujet.cpp.i: cmake_force
@@ -551,7 +565,7 @@ CMakeFiles/PolyInfusion.dir/src/reserves/Sujet.cpp.s: cmake_force
 CMakeFiles/PolyInfusion.dir/src/util/Format.cpp.o: CMakeFiles/PolyInfusion.dir/flags.make
 CMakeFiles/PolyInfusion.dir/src/util/Format.cpp.o: /Users/edwin/Documents/PolyMTL/A26/LOG2400/TP2_LOG2400_ModelisationPatron/src/util/Format.cpp
 CMakeFiles/PolyInfusion.dir/src/util/Format.cpp.o: CMakeFiles/PolyInfusion.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/edwin/Documents/PolyMTL/A26/LOG2400/TP2_LOG2400_ModelisationPatron/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_35) "Building CXX object CMakeFiles/PolyInfusion.dir/src/util/Format.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/edwin/Documents/PolyMTL/A26/LOG2400/TP2_LOG2400_ModelisationPatron/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_36) "Building CXX object CMakeFiles/PolyInfusion.dir/src/util/Format.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/PolyInfusion.dir/src/util/Format.cpp.o -MF CMakeFiles/PolyInfusion.dir/src/util/Format.cpp.o.d -o CMakeFiles/PolyInfusion.dir/src/util/Format.cpp.o -c /Users/edwin/Documents/PolyMTL/A26/LOG2400/TP2_LOG2400_ModelisationPatron/src/util/Format.cpp
 
 CMakeFiles/PolyInfusion.dir/src/util/Format.cpp.i: cmake_force
@@ -583,6 +597,7 @@ PolyInfusion_OBJECTS = \
 "CMakeFiles/PolyInfusion.dir/src/machine/Reglages.cpp.o" \
 "CMakeFiles/PolyInfusion.dir/src/operations/CatalogueRoutines.cpp.o" \
 "CMakeFiles/PolyInfusion.dir/src/operations/ChangementPortions.cpp.o" \
+"CMakeFiles/PolyInfusion.dir/src/operations/ChangementReglage.cpp.o" \
 "CMakeFiles/PolyInfusion.dir/src/operations/ChangementSelection.cpp.o" \
 "CMakeFiles/PolyInfusion.dir/src/operations/Historique.cpp.o" \
 "CMakeFiles/PolyInfusion.dir/src/operations/IterateurRoutine.cpp.o" \
@@ -622,6 +637,7 @@ PolyInfusion: CMakeFiles/PolyInfusion.dir/src/machine/MachinePolyInfusion.cpp.o
 PolyInfusion: CMakeFiles/PolyInfusion.dir/src/machine/Reglages.cpp.o
 PolyInfusion: CMakeFiles/PolyInfusion.dir/src/operations/CatalogueRoutines.cpp.o
 PolyInfusion: CMakeFiles/PolyInfusion.dir/src/operations/ChangementPortions.cpp.o
+PolyInfusion: CMakeFiles/PolyInfusion.dir/src/operations/ChangementReglage.cpp.o
 PolyInfusion: CMakeFiles/PolyInfusion.dir/src/operations/ChangementSelection.cpp.o
 PolyInfusion: CMakeFiles/PolyInfusion.dir/src/operations/Historique.cpp.o
 PolyInfusion: CMakeFiles/PolyInfusion.dir/src/operations/IterateurRoutine.cpp.o
@@ -640,7 +656,7 @@ PolyInfusion: CMakeFiles/PolyInfusion.dir/src/reserves/Sujet.cpp.o
 PolyInfusion: CMakeFiles/PolyInfusion.dir/src/util/Format.cpp.o
 PolyInfusion: CMakeFiles/PolyInfusion.dir/build.make
 PolyInfusion: CMakeFiles/PolyInfusion.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/Users/edwin/Documents/PolyMTL/A26/LOG2400/TP2_LOG2400_ModelisationPatron/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_36) "Linking CXX executable PolyInfusion"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/Users/edwin/Documents/PolyMTL/A26/LOG2400/TP2_LOG2400_ModelisationPatron/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_37) "Linking CXX executable PolyInfusion"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/PolyInfusion.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.

@@ -13,14 +13,14 @@ public:
     void ajouter(double quantite);
     void retirer(double quantite);   
     std::string decrireEtat() const;
-    const std::string& identifiant() const;
-    const std::string& nom() const;
-    const std::string& complement() const;
-    const std::string& unite() const;
-    double quantite() const;
+    const std::string& obtenirIdentifiant() const;
+    const std::string& obtenirNom() const;
+    const std::string& obtenirComplement() const;
+    const std::string& obtenirUnite() const;
+    double obtenirQuantite() const;
 
 protected:
-        void avertir() override;
+        void notifier() override;
 private:
 
     void changerQuantite(double nouvelleQuantite);
