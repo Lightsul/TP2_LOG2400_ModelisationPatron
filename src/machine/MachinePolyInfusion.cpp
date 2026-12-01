@@ -2,7 +2,6 @@
 
 #include "operations/ChangementPortions.h"
 #include "operations/ChangementSelection.h"
-#include "operations/IterateurRoutine.h"
 #include "profils/Besoins.h"
 #include "profils/ProfilInfusionDirecte.h"
 #include "profils/ProfilInfusionRincage.h"
@@ -14,6 +13,7 @@ MachinePolyInfusion::MachinePolyInfusion(const FabriqueComposants& fabrique)
     : chauffage_(fabrique.creerChauffage())
     , distEau_(fabrique.creerDistributeurEau(reserves_.obtenirEau()))
     , distThe_(fabrique.creerDistributeurThe(reserves_))
+    , catalogue_(reglages_)
 {
     profils_["vert"] = std::make_unique<ProfilInfusionDirecte>("vert", 5, 250, 80, 120);
     profils_["noir"] = std::make_unique<ProfilInfusionDirecte>("noir", 5, 250, 95, 180);
@@ -48,6 +48,30 @@ void MachinePolyInfusion::afficherConfiguration() const
     reglages_.afficher();
 }
 
+void MachinePolyInfusion::appliquerRoutine(const std::string& nom)
+{
+    const Routine* routine = trouverRoutine(nom);
+    if (routine == nullptr) {
+        return;
+    }
+    // Une copie par exécution : deux exécutions de la même routine s'annulent indépendamment.
+    historique_.executer(routine->cloner());
+    std::cout << "Routine appliquée : " << nom << ".\n";
+}
+
+void MachinePolyInfusion::afficherApercu(const std::string& nom) const
+{
+    const Routine* routine = trouverRoutine(nom);
+    if (routine == nullptr) {
+        return;
+    }
+    const auto iterateur = routine->creerIterateur();
+    int numero = 1;
+    for (iterateur->premier(); !iterateur->testFin(); iterateur->suivant()) {
+        std::cout << numero++ << ". " << iterateur->courant().decrire() << "\n";
+    }
+}
+
 void MachinePolyInfusion::infuser()
 {
     const auto trouve = profils_.find(reglages_.obtenirThe());
@@ -56,13 +80,17 @@ void MachinePolyInfusion::infuser()
         return;
     }
     const ProfilInfusion& profil = *trouve->second;
-    const Besoins besoins = profil.calculerBesoins(*distEau_, *distThe_);
+    const int portions = reglages_.obtenirPortions();
+    // Les réserves sont vérifiées pour toutes les portions avant la moindre consommation.
+    const Besoins besoins = profil.calculerBesoins(*distEau_, *distThe_).multiplier(portions);
     if (!reserves_.verifier(profil.obtenirNomThe(), besoins.eau, besoins.the)) {
         return;
     }
-    std::cout << "Préparation d’un thé " << profil.obtenirNomThe() << ".\n";
-    profil.preparer(*chauffage_, *distEau_, *distThe_, chambre_);
-    std::cout << "Votre thé est prêt.\n";
+    for (int i = 0; i < portions; ++i) {
+        std::cout << "Préparation d’un thé " << profil.obtenirNomThe() << ".\n";
+        profil.preparer(*chauffage_, *distEau_, *distThe_, chambre_);
+        std::cout << "Votre thé est prêt.\n";
+    }
 }
 
 void MachinePolyInfusion::afficherReserves() const
@@ -96,4 +124,13 @@ void MachinePolyInfusion::activerNotifications(bool actives)
         reserves_.desabonner(notificationDistante_);
         std::cout << "Notifications à distance désactivées.\n";
     }
+}
+
+const Routine* MachinePolyInfusion::trouverRoutine(const std::string& nom) const
+{
+    const Routine* routine = catalogue_.trouver(nom);
+    if (routine == nullptr) {
+        std::cout << "Erreur : routine inconnue : " << nom << ".\n";
+    }
+    return routine;
 }

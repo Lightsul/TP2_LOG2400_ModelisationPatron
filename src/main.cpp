@@ -81,10 +81,10 @@ int main(int argc, char* argv[])
             machine.retablir();
             break;
         case console::TypeInstruction::Routine:
-            std::cout << "À implémenter : routine " << instruction.nom << ".\n";
+            machine.appliquerRoutine(instruction.nom);
             break;
         case console::TypeInstruction::Apercu:
-            std::cout << "À implémenter : aperçu " << instruction.nom << ".\n";
+            machine.afficherApercu(instruction.nom);
             break;
         }
     }

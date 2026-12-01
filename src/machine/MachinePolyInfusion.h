@@ -31,8 +31,12 @@ public:
     void annuler();
     void retablir();
     void afficherConfiguration() const;
+    void appliquerRoutine(const std::string& nom);
+    void afficherApercu(const std::string& nom) const;
 
 private:
+    // Affiche une erreur et renvoie nullptr si la routine n'existe pas.
+    const Routine* trouverRoutine(const std::string& nom) const;
     void remplir(Reserve& reserve, double quantite);
 
     AlerteEcran alerteEcran_;
@@ -44,6 +48,8 @@ private:
     std::unique_ptr<DistributeurThe> distThe_;
     ChambreInfusion chambre_;
     std::map<std::string, std::unique_ptr<ProfilInfusion>> profils_;
+    // Déclaré avant le catalogue, ses routines gardent une référence vers les réglages.
     Reglages reglages_;
+    CatalogueRoutines catalogue_;
     Historique historique_;
 };
