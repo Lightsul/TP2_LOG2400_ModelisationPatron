@@ -9,5 +9,5 @@ public:
     void chauffer(double temperature, const std::string& libelle) const;
 
 protected:
-    virtual double vitesse() const = 0; // en °C par seconde
+    virtual double vitesse() const = 0;
 };

@@ -1,0 +1,39 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "PolyInfusion compact",
+            "type": "cppdbg",
+            "request": "launch",
+            "program": "${workspaceFolder}/build/PolyInfusion",
+            "args": ["compact"],
+            "cwd": "${workspaceFolder}",
+            "externalConsole": false,
+            "MIMode": "gdb",
+            "osx": { "MIMode": "lldb" },
+            "windows": {
+                "type": "cppvsdbg",
+                "program": "${workspaceFolder}/build/Debug/PolyInfusion.exe",
+                "console": "integratedTerminal"
+            },
+            "preLaunchTask": "CMake : compiler"
+        },
+        {
+            "name": "PolyInfusion pro",
+            "type": "cppdbg",
+            "request": "launch",
+            "program": "${workspaceFolder}/build/PolyInfusion",
+            "args": ["pro"],
+            "cwd": "${workspaceFolder}",
+            "externalConsole": false,
+            "MIMode": "gdb",
+            "osx": { "MIMode": "lldb" },
+            "windows": {
+                "type": "cppvsdbg",
+                "program": "${workspaceFolder}/build/Debug/PolyInfusion.exe",
+                "console": "integratedTerminal"
+            },
+            "preLaunchTask": "CMake : compiler"
+        }
+    ]
+}

@@ -16,7 +16,6 @@ public:
 
     const std::string& obtenirNomThe() const;
 
-    // Quantités réellement consommées, pertes du modèle comprises.
     virtual Besoins calculerBesoins(const DistributeurEau& distEau,
                                     const DistributeurThe& distThe) const = 0;
     virtual void preparer(const SystemeChauffage& chauffage, DistributeurEau& distEau,

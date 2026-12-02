@@ -7,12 +7,11 @@
 #include <memory>
 #include <string>
 
-// Routines prédéfinies, construites au lancement sans exécuter aucune de leurs opérations.
 class CatalogueRoutines {
 public:
     explicit CatalogueRoutines(Reglages& reglages);
 
-    const Routine* trouver(const std::string& nom) const; // nullptr si la routine n'existe pas
+    const Routine* trouver(const std::string& nom) const;
 
 private:
     std::map<std::string, std::unique_ptr<Routine>> routines_;

@@ -4,7 +4,7 @@
 
 namespace {
 
-constexpr double FACTEUR_PERTES = 1.2; // 20 % d'eau en plus à cause des pertes
+constexpr double FACTEUR_PERTES = 1.2;
 
 }
 

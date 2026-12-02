@@ -14,7 +14,7 @@ CatalogueRoutines::CatalogueRoutines(Reglages& reglages)
     duo->ajouter(std::make_unique<ChangementPortions>(reglages, 2));
 
     auto matin = std::make_unique<Routine>("matin");
-    matin->ajouter(duo->cloner()); // la sous-routine duo, pas une copie de ses commandes
+    matin->ajouter(duo->cloner());
     matin->ajouter(std::make_unique<ChangementSelection>(reglages, "oolong"));
 
     routines_["solo"] = std::move(solo);

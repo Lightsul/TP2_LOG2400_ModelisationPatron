@@ -7,7 +7,6 @@
 #include <string>
 #include <vector>
 
-// Regroupe des changements élémentaires et d'autres routines (Composite).
 class Routine : public Operation {
 public:
     explicit Routine(std::string nom);

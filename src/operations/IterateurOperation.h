@@ -2,7 +2,6 @@
 
 class ChangementReglage;
 
-// Parcourt les changements élémentaires d'une opération sans exposer sa structure.
 class IterateurOperation {
 public:
     virtual ~IterateurOperation() = default;

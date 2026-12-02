@@ -1,0 +1,83 @@
+> PolyInfusion pro
+Machine PolyInfusion démarrée : modèle Pro.
+
+> selection vert
+Thé sélectionné : vert.
+
+> portions 3
+Nombre de portions : 3.
+
+> apercu matin
+1. Sélectionner le thé noir.
+2. Régler le nombre de portions à 2.
+3. Sélectionner le thé oolong.
+
+> configuration
+Thé sélectionné : vert.
+Nombre de portions : 3.
+
+> routine matin
+Thé sélectionné : noir.
+Nombre de portions : 2.
+Thé sélectionné : oolong.
+Routine appliquée : matin.
+
+> configuration
+Thé sélectionné : oolong.
+Nombre de portions : 2.
+
+> undo
+Opération annulée.
+
+> configuration
+Thé sélectionné : vert.
+Nombre de portions : 3.
+
+> redo
+Opération rétablie.
+
+> configuration
+Thé sélectionné : oolong.
+Nombre de portions : 2.
+
+> routine matin
+Thé sélectionné : noir.
+Nombre de portions : 2.
+Thé sélectionné : oolong.
+Routine appliquée : matin.
+> undo
+Opération annulée.
+
+> configuration
+Thé sélectionné : oolong.
+Nombre de portions : 2.
+
+> undo
+Opération annulée.
+
+> configuration
+Thé sélectionné : vert.
+Nombre de portions : 3.
+
+> redo
+Opération rétablie.
+
+> configuration
+Thé sélectionné : oolong.
+Nombre de portions : 2.
+
+> redo
+Opération rétablie.
+
+> configuration
+Thé sélectionné : oolong.
+Nombre de portions : 2.
+
+> reserves
+Eau : 2000 mL
+Thé vert : 20 g
+Thé noir : 20 g
+Thé oolong : 20 g
+
+> q
+Arrêt de PolyInfusion.

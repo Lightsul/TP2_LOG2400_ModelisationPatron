@@ -6,7 +6,7 @@
 
 namespace {
 
-constexpr double TEMPERATURE_DEPART = 20.0; // chaque chauffage part d'une eau à 20 °C
+constexpr double TEMPERATURE_DEPART = 20.0;
 
 }
 

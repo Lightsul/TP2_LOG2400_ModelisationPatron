@@ -54,7 +54,6 @@ void MachinePolyInfusion::appliquerRoutine(const std::string& nom)
     if (routine == nullptr) {
         return;
     }
-    // Une copie par exécution : deux exécutions de la même routine s'annulent indépendamment.
     historique_.executer(routine->cloner());
     std::cout << "Routine appliquée : " << nom << ".\n";
 }
@@ -81,7 +80,6 @@ void MachinePolyInfusion::infuser()
     }
     const ProfilInfusion& profil = *trouve->second;
     const int portions = reglages_.obtenirPortions();
-    // Les réserves sont vérifiées pour toutes les portions avant la moindre consommation.
     const Besoins besoins = profil.calculerBesoins(*distEau_, *distThe_).multiplier(portions);
     if (!reserves_.verifier(profil.obtenirNomThe(), besoins.eau, besoins.the)) {
         return;

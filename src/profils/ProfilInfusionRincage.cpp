@@ -22,7 +22,7 @@ void ProfilInfusionRincage::preparer(const SystemeChauffage& chauffage, Distribu
 {
     chauffage.chauffer(temperature_, "Chauffage de l’eau de rinçage");
     distEau.distribuer(volumeRincage_);
-    distThe.doser(nomThe_, quantiteThe_); // dosées une seule fois, gardées pour l'infusion
+    distThe.doser(nomThe_, quantiteThe_);
     chambre.rincer();
     chambre.evacuer();
     chauffage.chauffer(temperature_, "Chauffage de l’eau de préparation");

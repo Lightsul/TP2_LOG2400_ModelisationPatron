@@ -4,7 +4,7 @@
 
 namespace {
 
-constexpr double FACTEUR_PERTES = 1.1; // 10 % de feuilles en plus à cause des pertes
+constexpr double FACTEUR_PERTES = 1.1;
 
 }
 

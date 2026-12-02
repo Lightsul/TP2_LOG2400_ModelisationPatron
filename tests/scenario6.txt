@@ -1,0 +1,93 @@
+> PolyInfusion compact
+Machine PolyInfusion démarrée : modèle Compact.
+
+> selection oolong
+Thé sélectionné : oolong.
+
+> portions 2
+Nombre de portions : 2.
+
+> infuser
+Préparation d’un thé oolong.
+Chauffage de l’eau de rinçage à 90 °C : 14 secondes simulées.
+Consommation d’eau : 60 mL.
+Consommation de thé oolong : 5,5 g.
+Rinçage des feuilles.
+Évacuation de l’eau de rinçage.
+Chauffage de l’eau de préparation à 90 °C : 14 secondes simulées.
+Consommation d’eau : 300 mL.
+Infusion : 90 secondes simulées.
+Service : 250 mL.
+Votre thé est prêt.
+Préparation d’un thé oolong.
+Chauffage de l’eau de rinçage à 90 °C : 14 secondes simulées.
+Consommation d’eau : 60 mL.
+Consommation de thé oolong : 5,5 g.
+[Écran] Réserve de thé oolong faible : 9 g.
+[Notification distante] Réserve de thé oolong faible : 9 g.
+Rinçage des feuilles.
+Évacuation de l’eau de rinçage.
+Chauffage de l’eau de préparation à 90 °C : 14 secondes simulées.
+Consommation d’eau : 300 mL.
+Infusion : 90 secondes simulées.
+Service : 250 mL.
+Votre thé est prêt.
+
+> reserves
+Eau : 1280 mL
+Thé vert : 20 g
+Thé noir : 20 g
+Thé oolong : 9 g
+
+> infuser
+Erreur : réserve de thé oolong insuffisante.
+Quantité requise : 11 g. Quantité disponible : 9 g.
+Aucune consommation effectuée.
+
+> reserves
+Eau : 1280 mL
+Thé vert : 20 g
+Thé noir : 20 g
+Thé oolong : 9 g
+
+> undo
+Opération annulée.
+
+> configuration
+Thé sélectionné : oolong.
+Nombre de portions : 1.
+
+> reserves
+Eau : 1280 mL
+Thé vert : 20 g
+Thé noir : 20 g
+Thé oolong : 9 g
+
+> infuser
+Préparation d’un thé oolong.
+Chauffage de l’eau de rinçage à 90 °C : 14 secondes simulées.
+Consommation d’eau : 60 mL.
+Consommation de thé oolong : 5,5 g.
+Rinçage des feuilles.
+Évacuation de l’eau de rinçage.
+Chauffage de l’eau de préparation à 90 °C : 14 secondes simulées.
+Consommation d’eau : 300 mL.
+Infusion : 90 secondes simulées.
+Service : 250 mL.
+Votre thé est prêt.
+
+> reserves
+Eau : 920 mL
+Thé vert : 20 g
+Thé noir : 20 g
+Thé oolong : 3,5 g
+
+> redo
+Opération rétablie.
+
+> configuration
+Thé sélectionné : oolong.
+Nombre de portions : 2.
+
+> q
+Arrêt de PolyInfusion.

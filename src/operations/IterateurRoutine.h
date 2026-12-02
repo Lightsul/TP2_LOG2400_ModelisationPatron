@@ -17,6 +17,6 @@ public:
     const ChangementReglage& courant() const override;
 
 private:
-    std::vector<const ChangementReglage*> elementaires_; // sous-routines dépliées, dans l'ordre
+    std::vector<const ChangementReglage*> elementaires_;
     std::size_t position_ = 0;
 };
